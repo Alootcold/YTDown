@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YTDown</string>
+    <string name="app_version_label">版本 3.0.0</string>
+
+    <!-- 导航 -->
+    <string name="nav_home">首页</string>
+    <string name="nav_downloads">下载</string>
+    <string name="nav_history">历史</string>
+
+    <!-- 通用动作 -->
+    <string name="action_more_options">更多</string>
+    <string name="action_settings">设置</string>
+    <string name="action_about">关于</string>
+    <string name="action_back">返回</string>
+    <string name="action_download">下载</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_retry">重试</string>
+    <string name="action_delete">删除</string>
+    <string name="action_share">分享</string>
+    <string name="action_open">打开</string>
+    <string name="action_expand">展开</string>
+    <string name="action_collapse">收起</string>
+    <string name="action_clear">清空</string>
+    <string name="action_close">关闭</string>
+    <string name="login_partial">已拿到 %1$d 条 cookie，还在等登录态（需要 LOGIN_INFO + SAPISID）。</string>
+    <string name="settings_egress_result">出口 IP：%1$s（%2$s）</string>
+    <string name="settings_egress_title">出口 IP</string>
+    <string name="settings_egress_unknown">还没检测。点「检测出口 IP」—— YouTube 基本只拦机房 IP，看一眼就知道当前节点行不行。</string>
+    <string name="settings_egress_datacenter">这是机房 / 云服务器地址，YouTube 几乎必拦 —— 换成住宅 / 非机房节点试试。</string>
+    <string name="settings_egress_check">检测出口 IP</string>
+    <string name="action_sign_in">登录 YouTube</string>
+    <string name="login_title">登录 YouTube</string>
+    <string name="login_desc">在下面完成登录。检测到登录成功后会自动保存会话并重新解析，无需再导出 cookies.txt。</string>
+    <string name="login_waiting">等待登录完成…</string>
+    <string name="login_saved">登录成功，会话已保存，正在重新解析…</string>
+    <string name="login_failed">未检测到登录状态。请先在网页里完成登录，再点「我已登录」。</string>
+    <string name="login_check_now">我已登录</string>
+    <string name="login_use_desktop">切换桌面版页面</string>
+    <string name="login_use_mobile">切换手机版页面</string>
+    <string name="settings_cookies_sign_in">登录 YouTube</string>
+    <string name="settings_cookies_sign_in_summary">在 App 内登录并自动保存会话 —— 拿到可用登录态最省事的办法。</string>
+    <string name="action_direct_retry">直连重试</string>
+    <string name="action_import_cookies">导入 Cookies</string>
+    <string name="settings_po_token">进阶</string>
+    <string name="settings_po_token_title">YouTube PO Token（可选）</string>
+    <string name="settings_po_token_summary">YouTube 现在对 web / mweb 客户端的自适应流强制校验 PO Token，填了才能拿到 1080p 以上的流。没有令牌就留空。</string>
+    <string name="settings_po_token_hint">粘贴令牌（web.gvs+… 或纯 base64 值）</string>
+    <string name="settings_po_token_save">保存</string>
+    <string name="settings_po_token_saved">PO Token 已保存</string>
+    <string name="settings_po_token_cleared">PO Token 已清除</string>
+
+    <!-- 首页 -->
+    <string name="home_link_hint">粘贴 YouTube 链接</string>
+    <string name="meta_video_line">%1$s · %2$s 次观看 · %3$s</string>
+    <string name="home_empty_all_title">还没有内容</string>
+    <string name="home_empty_all_desc">请在顶部粘贴 YouTube 链接以解析视频</string>
+    <string name="home_empty_video_title">还没有解析出视频</string>
+    <string name="home_empty_video_desc">请在顶部粘贴 YouTube 链接以解析视频</string>
+    <string name="home_empty_audio_title">还没有解析出音频</string>
+    <string name="home_empty_audio_desc">请在顶部粘贴 YouTube 链接以解析视频</string>
+    <string name="home_parsing">正在获取视频信息…</string>
+    <string name="home_parsed">已加入列表</string>
+    <string name="option_dialog_title">选择下载画质</string>
+    <string name="option_video_audio">%1$s (视频+音频)</string>
+    <string name="option_video_only">%1$s (仅视频)</string>
+    <string name="option_audio_only">仅音频 (%1$s)</string>
+    <string name="home_parse_failed_title">无法解析该链接</string>
+
+    <!-- 下载格式 -->
+    <string name="format_video_audio">视频 + 音频</string>
+    <string name="format_video_only">仅视频</string>
+    <string name="format_audio_only">仅音频</string>
+
+    <!-- 下载状态 -->
+    <string name="status_queued">等待中</string>
+    <string name="status_resolving">解析中</string>
+    <string name="status_downloading">下载中</string>
+    <string name="status_merging">合并中</string>
+    <string name="status_completed">已完成</string>
+    <string name="status_failed">失败</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_cancelled">已取消</string>
+
+    <string name="size_progress">%1$s / %2$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="speed_label">%1$s</string>
+    <string name="download_meta_line">%1$s · %2$s · %3$s</string>
+    <string name="download_queued_message">已加入下载队列</string>
+
+    <!-- 下载列表 -->
+    <string name="downloads_subtitle">%1$d 个进行中</string>
+    <string name="downloads_section_active">进行中</string>
+    <string name="downloads_section_queued">等待中</string>
+    <string name="downloads_section_paused">已暂停</string>
+    <string name="downloads_section_failed">失败</string>
+    <string name="downloads_empty_title">还没有下载任务</string>
+    <string name="downloads_empty_desc">在首页粘贴链接即可开始下载。</string>
+    <string name="downloads_long_press_delete">长按可删除</string>
+    <string name="downloads_delete_dialog_title">删除这个下载任务？</string>
+    <string name="downloads_delete_dialog_message">「%1$s」将被移除，已下载的分片文件也会一并清除。</string>
+
+    <!-- 详情页 -->
+    <string name="detail_title">视频详情</string>
+    <string name="detail_missing_title">视频不可用</string>
+    <string name="detail_missing_desc">该链接已不在本地列表中。</string>
+    <string name="detail_description_header">简介</string>
+    <string name="detail_description_placeholder">%1$s，由 %2$s 分享。下载最高画质的视频与音频轨，离线随时观看。</string>
+    <string name="detail_views">%1$s 次观看</string>
+    <string name="detail_likes">%1$s 个赞</string>
+    <string name="detail_task_progress">正在下载 %1$s</string>
+
+    <!-- 历史 -->
+    <string name="history_subtitle">%1$d 个文件</string>
+    <string name="history_empty_title">暂无下载记录</string>
+    <string name="history_empty_desc">下载完成的文件会出现在这里。</string>
+    <string name="history_meta_line">%1$s · %2$s · %3$s</string>
+
+    <!-- 设置 -->
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_system">系统</string>
+    <string name="settings_predictive_back">预测式返回</string>
+    <string name="settings_predictive_back_summary">侧滑返回时页面跟随手指横向滑动；关闭后改为淡入淡出</string>
+    <string name="settings_download">下载</string>
+    <string name="settings_default_quality">默认画质</string>
+    <string name="settings_default_quality_summary">开始下载时采用</string>
+    <string name="quality_best">最佳</string>
+    <string name="quality_1080">1080P</string>
+    <string name="quality_720">720P</string>
+    <string name="quality_480">480P</string>
+    <string name="settings_default_format">默认格式</string>
+    <string name="settings_default_format_summary">保存到本地的内容</string>
+    <string name="settings_engine">解析引擎</string>
+    <string name="settings_engine_version">已安装版本</string>
+    <string name="settings_engine_not_installed">未安装</string>
+    <string name="settings_auto_update">自动检查更新</string>
+    <string name="settings_auto_update_summary">每次启动应用时检查；更新始终由你手动确认</string>
+    <string name="settings_check_update">立即检查</string>
+    <string name="settings_update_now">立即更新</string>
+    <string name="settings_update_available">发现新版本 %1$s</string>
+    <string name="settings_engine_up_to_date">引擎已是最新版本</string>
+    <string name="settings_engine_update_failed">更新失败：%1$s</string>
+    <string name="settings_engine_installing">正在更新引擎…</string>
+    <string name="settings_engine_updated">引擎已更新到 %1$s</string>
+
+    <!-- 引擎检查（启动时的一次可见反馈） -->
+    <string name="engine_checking_title">正在检查引擎版本…</string>
+    <string name="engine_checking_body">正在准备引擎并联网获取最新版本信息…</string>
+    <string name="engine_update_title">发现新版本</string>
+    <string name="engine_update_body">引擎有新版本 %1$s 可用，要立即更新吗？</string>
+    <string name="engine_update_later">稍后</string>
+    <string name="engine_check_failed">检查失败：%1$s</string>
+    <string name="engine_not_ready">解析引擎尚未就绪</string>
+    <string name="settings_cookies">登录凭据</string>
+    <string name="settings_cookies_title">YouTube cookies</string>
+    <string name="settings_cookies_summary_missing">尚未导入。从已登录的浏览器导出 cookies.txt 并导入，即可绕过 YouTube 的机器人校验。</string>
+    <string name="settings_cookies_summary_imported">已导入 · %1$s · %2$s</string>
+    <string name="settings_cookies_import">导入 cookies</string>
+    <string name="settings_cookies_replace">替换</string>
+    <string name="settings_cookies_clear">移除</string>
+    <string name="settings_cookies_imported">cookies 已导入（%1$s）</string>
+    <string name="settings_cookies_imported_no_auth">已导入，但不是登录态：缺少 %1$s。导出 cookies 的浏览器当时没有登录 YouTube。</string>
+    <string name="settings_cookies_auth_ok">检测到登录态</string>
+    <string name="settings_cookies_auth_missing">不是登录态：缺少 %1$s</string>
+    <string name="settings_cookies_auth_detail">共 %1$d 条 YouTube Cookie，其中 %2$d 条已过期</string>
+    <string name="settings_cookies_export_guide_title">怎么导出 cookies.txt</string>
+    <string name="settings_cookies_export_guide">① 在电脑浏览器登录 YouTube；② 安装扩展 Get cookies.txt LOCALLY；③ 打开 youtube.com，用该扩展导出 cookies.txt；④ 回到这里点「导入 cookies」选中这个文件。必须从已登录的浏览器导出，否则 YouTube 会按匿名处理。</string>
+    <string name="settings_network">网络</string>
+    <string name="settings_network_title">连接状态</string>
+    <string name="settings_network_checking">正在检测…</string>
+    <string name="settings_network_via_vpn">流量已走代理（%1$s）· DNS %2$s</string>
+    <string name="settings_network_not_vpn">没有走代理（当前：%1$s）。DNS 解析被污染，无法访问 YouTube。</string>
+    <string name="settings_network_dns_title">解析结果</string>
+    <string name="settings_network_dns_detail">www.youtube.com → %1$s</string>
+    <string name="settings_network_recheck">重新检测</string>
+    <string name="settings_session_mode_title">解析模式</string>
+    <string name="settings_session_mode_anon">匿名 —— 没有可用的登录态 Cookies。YouTube 可能会要求验证，换代理节点或导入 Cookies 更稳。</string>
+    <string name="settings_session_mode_authed">登录态 —— 已用 Cookies 登录。下载时会带上会话；若被拦，多半是出口 IP 被标记。</string>
+    <string name="settings_cookies_cleared">cookies 已移除</string>
+    <string name="settings_cookies_import_failed">导入失败：%1$s</string>
+    <string name="cookies_error_unreadable">无法读取所选文件。</string>
+    <string name="cookies_error_too_large">文件过大，不像 cookies.txt。</string>
+    <string name="cookies_error_not_netscape">不是 Netscape 格式的 cookies.txt —— 首行应为 # HTTP Cookie File。</string>
+    <string name="cookies_error_no_youtube">文件里没有 youtube.com 的 Cookie，请导出 YouTube 登录态。</string>
+    <string name="settings_about">关于</string>
+
+    <!-- 格式转换器 -->
+    <string name="settings_tools">工具</string>
+    <string name="action_format_converter">格式转换</string>
+    <string name="settings_format_converter_summary">用内置 FFmpeg 转换本地的视频或音频文件</string>
+    <string name="converter_title">格式转换</string>
+    <string name="converter_source">源文件</string>
+    <string name="converter_target">目标格式</string>
+    <string name="converter_no_file">尚未选择文件</string>
+    <string name="converter_pick_file">选择文件</string>
+    <string name="converter_pick_title">选择视频或音频文件</string>
+    <string name="converter_pick_hint">支持 MP4 · MKV · WebM · MP3 · M4A 等</string>
+    <string name="converter_picked_detail">%1$s · 点击更换</string>
+    <string name="converter_save_hint">转换结果保存到「相册 / YTDown / Converted」</string>
+    <string name="converter_start">开始转换</string>
+    <string name="converter_running">正在转换中…</string>
+    <string name="converter_not_implemented_yet">FFmpeg 执行部分正在接入</string>
+    <string name="converter_success">转换成功，已保存至相册</string>
+    <string name="converter_failed">转换失败：%1$s</string>
+
+    <!-- 关于 -->
+    <string name="about_version">版本 %1$s（%2$d）</string>
+    <string name="about_description">YTDown 只做一件事：把链接变成离线文件。独立轻量引擎负责解析直链，真正的下载与进度全部由 Android 原生网络能力接管。</string>
+    <string name="about_min_sdk">最低系统版本</string>
+    <string name="about_min_sdk_value">Android 12（API 31）</string>
+    <string name="about_locales">语言</string>
+    <string name="about_locales_value">英文、简体中文、繁體中文</string>
+    <string name="about_license_header">开源组件</string>
+    <string name="about_license_body">OkHttp、Jetpack Compose、WorkManager、Coil 等组件均遵循 Apache License 2.0 协议。</string>
+
+    <!-- 通知与错误 -->
+    <string name="notification_channel_downloads">下载任务</string>
+    <string name="error_engine_missing">解析引擎尚未安装，请到「设置 → 解析引擎」安装或更新。</string>
+    <string name="error_resolve_failed">解析失败：%1$s</string>
+    <string name="error_invalid_url">这不是一个有效的链接。</string>
+    <string name="error_no_stream">没有找到可下载的媒体流。</string>
+    <string name="error_foreground_denied">系统阻止了后台下载服务，请重新开始下载。</string>
+    <string name="error_download_io">下载中断：%1$s。重试会重新获取直链并继续下载。</string>
+    <string name="error_download_403">下载被 CDN 拒绝（403）。若你导入了 Cookies，多半是登录态失效，或导出 cookies 的 IP 与当前代理节点不一致 —— 重新登录后重新导出即可；否则重新开始下载。</string>
+    <string name="error_blocked_cookies">解析被拦截：请前往设置导入 Cookies 后重试！</string>
+    <string name="error_blocked_cookies_authed">解析被拦截：YouTube 返回的是验证页，不是视频。登录态没挡住它 —— 多半是出口 IP 被标记（机房 IP 会被直接拒）或 Cookies 已失效：请换个代理节点，或重新登录后重新导出 Cookies。</string>
+    <string name="error_network_reason_refused">连接被拒绝</string>
+    <string name="error_network_reason_timeout">连接超时</string>
+    <string name="error_network_reason_dns">域名解析失败</string>
+    <string name="error_network_reason_unreachable">网络不可达</string>
+    <string name="error_network_generic">无法连接 YouTube（%1$s）。请检查网络后重试。</string>
+    <string name="error_network_vpn_blocked">无法连接 YouTube（%1$s）。代理在运行，但本 App 的流量没走通 —— 请在代理客户端换个节点，并确认 YTDown 不在「访问控制」排除名单里。</string>
+    <string name="error_network_no_proxy">无法连接 YouTube（%1$s）。当前网络未走代理（%2$s），DNS 被污染 —— 请开启代理，并确认 YTDown 不在「访问控制」排除名单里。</string>
+
+    <!-- 玻璃游乐场 -->
+    <string name="settings_glass">液态玻璃</string>
+    <string name="action_glass_playground">玻璃游乐场</string>
+    <string name="settings_glass_playground_summary">实时调节底部栏的材质</string>
+    <string name="glass_playground_title">玻璃游乐场</string>
+    <string name="glass_playground_params">材质参数</string>
+    <string name="glass_playground_preview_text">液态玻璃</string>
+    <string name="glass_param_corner_radius">圆角半径</string>
+    <string name="glass_param_blur_radius">模糊半径</string>
+    <string name="glass_param_refraction_height">折射高度</string>
+    <string name="glass_param_refraction_amount">折射量</string>
+    <string name="glass_param_chromatic_aberration">色散强度</string>
+    <string name="glass_param_reset">恢复默认</string>
+</resources>

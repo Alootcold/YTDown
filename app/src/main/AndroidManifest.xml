@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 解析引擎版本清单检查、引擎二进制下载、视频流下载 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 下载任务以前台服务方式运行，长任务不被系统回收 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- Android 13+ 通知权限（未授予时下载仍可进行，仅不展示进度通知） -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".YtDownApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:extractNativeLibs="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.YTDown"
+        tools:targetApi="33">
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|density|fontScale"
+            android:exported="true"
+            android:theme="@style/Theme.YTDown"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- 从其它应用分享 YouTube 链接直接进入 -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            Android 14（API 34）起：面向 34+ 的应用必须为**每一个**前台服务声明类型，
+            否则调用 startForeground() 会抛 SecurityException。
+
+            下载任务跑在 WorkManager 的 SystemForegroundService 里。该服务由
+            androidx.work 库自带声明，且**不含** foregroundServiceType，
+            所以必须由应用侧在这里用清单合并补上；类型选 dataSync
+            （官方对 dataSync 的定义就是「Data upload or download」，
+              对应我们「用户点击下载 → 原生写入文件」的行为）。
+            三要件缺一不可：
+              ① 本行的 android:foregroundServiceType="dataSync"
+              ② 清单权限 FOREGROUND_SERVICE_DATA_SYNC
+              ③ setForeground() 传入 FOREGROUND_SERVICE_TYPE_DATA_SYNC
+            注意：tools:node="merge" 表示这是**合并**库里的同名 service，
+            而不是新声明一个（否则会与库的声明冲突）。
+        -->
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:foregroundServiceType="dataSync"
+            tools:node="merge" />
+
+        <!-- 用系统播放器打开 / 分享下载好的文件 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

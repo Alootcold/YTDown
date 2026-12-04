@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 离线占位封面 4：石板蓝 + 灰玫 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#1B2430"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+    <path
+        android:fillColor="#37475C"
+        android:pathData="M0,0 L150,0 L74,180 L0,180 Z" />
+    <path
+        android:fillColor="#C98C8C"
+        android:pathData="M104,90 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <path
+        android:fillColor="#1B2430"
+        android:pathData="M96,77 L96,103 L117,90 Z" />
+</vector>

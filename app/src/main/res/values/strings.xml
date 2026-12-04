@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YTDown</string>
+    <string name="app_version_label">Version 3.0.0</string>
+
+    <!-- 导航 -->
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_history">History</string>
+
+    <!-- 通用动作 -->
+    <string name="action_more_options">More options</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_about">About</string>
+    <string name="action_back">Back</string>
+    <string name="action_download">Download</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+    <string name="action_expand">Show more</string>
+    <string name="action_collapse">Show less</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_close">Close</string>
+    <string name="login_partial">Got %1$d cookies so far — still waiting for the signed-in session (LOGIN_INFO + SAPISID).</string>
+    <string name="settings_egress_result">Exit IP: %1$s (%2$s)</string>
+    <string name="settings_egress_title">Exit IP</string>
+    <string name="settings_egress_unknown">Not checked yet. Tap “Check exit IP” — YouTube blocks datacenter addresses, so this tells you whether the current node can pass.</string>
+    <string name="settings_egress_datacenter">This is a datacenter / cloud address. YouTube blocks these almost always — switch to a residential node.</string>
+    <string name="settings_egress_check">Check exit IP</string>
+    <string name="action_sign_in">Sign in to YouTube</string>
+    <string name="login_title">Sign in to YouTube</string>
+    <string name="login_desc">Sign in below. Once the login is detected, the session is saved automatically and the video is parsed again — no need to export cookies.txt.</string>
+    <string name="login_waiting">Waiting for sign-in…</string>
+    <string name="login_saved">Signed in. Session saved, parsing again…</string>
+    <string name="login_failed">Sign-in not detected. Please finish signing in on the page, then tap “I have signed in”.</string>
+    <string name="login_check_now">I have signed in</string>
+    <string name="login_use_desktop">Use desktop page</string>
+    <string name="login_use_mobile">Use mobile page</string>
+    <string name="settings_cookies_sign_in">Sign in to YouTube</string>
+    <string name="settings_cookies_sign_in_summary">Sign in inside the app and the session is saved automatically — the easiest way to get a working login state.</string>
+    <string name="action_direct_retry">Direct retry</string>
+    <string name="action_import_cookies">Import cookies</string>
+    <string name="settings_po_token">Advanced</string>
+    <string name="settings_po_token_title">YouTube PO Token (optional)</string>
+    <string name="settings_po_token_summary">YouTube now checks a PO Token for the adaptive streams of the web / mweb clients. Fill one in to unlock them. Leave it empty if you do not have one.</string>
+    <string name="settings_po_token_hint">Paste the token (web.gvs+… or the raw base64 value)</string>
+    <string name="settings_po_token_save">Save</string>
+    <string name="settings_po_token_saved">PO Token saved</string>
+    <string name="settings_po_token_cleared">PO Token cleared</string>
+
+    <!-- 首页 -->
+    <string name="home_link_hint">Paste a YouTube link</string>
+    <string name="meta_video_line">%1$s · %2$s views · %3$s</string>
+    <string name="home_empty_all_title">Nothing here yet</string>
+    <string name="home_empty_all_desc">Paste a YouTube link at the top to parse a video</string>
+    <string name="home_empty_video_title">No video parsed yet</string>
+    <string name="home_empty_video_desc">Paste a YouTube link at the top to parse a video</string>
+    <string name="home_empty_audio_title">No audio parsed yet</string>
+    <string name="home_empty_audio_desc">Paste a YouTube link at the top to parse a video</string>
+    <string name="home_parsing">Fetching video details…</string>
+    <string name="home_parsed">Added to the list</string>
+    <string name="option_dialog_title">Choose download quality</string>
+    <string name="option_video_audio">%1$s (video + audio)</string>
+    <string name="option_video_only">%1$s (video only)</string>
+    <string name="option_audio_only">Audio only (%1$s)</string>
+    <string name="home_parse_failed_title">Could not read that link</string>
+
+    <!-- 下载格式 -->
+    <string name="format_video_audio">Video + audio</string>
+    <string name="format_video_only">Video only</string>
+    <string name="format_audio_only">Audio only</string>
+
+    <!-- 下载状态 -->
+    <string name="status_queued">Queued</string>
+    <string name="status_resolving">Resolving</string>
+    <string name="status_downloading">Downloading</string>
+    <string name="status_merging">Merging</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <string name="size_progress">%1$s / %2$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="speed_label">%1$s</string>
+    <string name="download_meta_line">%1$s · %2$s · %3$s</string>
+    <string name="download_queued_message">Added to the download queue</string>
+
+    <!-- 下载列表 -->
+    <string name="downloads_subtitle">%1$d in progress</string>
+    <string name="downloads_section_active">In progress</string>
+    <string name="downloads_section_queued">Queued</string>
+    <string name="downloads_section_paused">Paused</string>
+    <string name="downloads_section_failed">Failed</string>
+    <string name="downloads_empty_title">No download tasks</string>
+    <string name="downloads_empty_desc">Paste a link on the home screen to start one.</string>
+    <string name="downloads_long_press_delete">Long-press to delete</string>
+    <string name="downloads_delete_dialog_title">Delete this download?</string>
+    <string name="downloads_delete_dialog_message">“%1$s” will be removed, along with any partially downloaded files.</string>
+
+    <!-- 详情页 -->
+    <string name="detail_title">Video</string>
+    <string name="detail_missing_title">Video unavailable</string>
+    <string name="detail_missing_desc">This link is no longer in the local list.</string>
+    <string name="detail_description_header">Description</string>
+    <string name="detail_description_placeholder">%1$s, shared by %2$s. Download the highest quality video and audio tracks and keep them for offline viewing.</string>
+    <string name="detail_views">%1$s views</string>
+    <string name="detail_likes">%1$s likes</string>
+    <string name="detail_task_progress">Downloading %1$s</string>
+
+    <!-- 历史 -->
+    <string name="history_subtitle">%1$d files</string>
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_empty_desc">Finished downloads show up here.</string>
+    <string name="history_meta_line">%1$s · %2$s · %3$s</string>
+
+    <!-- 设置 -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_system">System</string>
+    <string name="settings_predictive_back">Predictive back</string>
+    <string name="settings_predictive_back_summary">Swipe back slides the page with your finger; off uses a cross-fade instead</string>
+    <string name="settings_download">Download</string>
+    <string name="settings_default_quality">Default quality</string>
+    <string name="settings_default_quality_summary">Applied when a download starts</string>
+    <string name="quality_best">Best</string>
+    <string name="quality_1080">1080P</string>
+    <string name="quality_720">720P</string>
+    <string name="quality_480">480P</string>
+    <string name="settings_default_format">Default format</string>
+    <string name="settings_default_format_summary">What gets saved to the device</string>
+    <string name="settings_engine">Parsing engine</string>
+    <string name="settings_engine_version">Installed version</string>
+    <string name="settings_engine_not_installed">Not installed</string>
+    <string name="settings_auto_update">Check for updates automatically</string>
+    <string name="settings_auto_update_summary">Checked every time the app starts; updates are always confirmed manually</string>
+    <string name="settings_check_update">Check now</string>
+    <string name="settings_update_now">Update now</string>
+    <string name="settings_update_available">Engine version %1$s is available</string>
+    <string name="settings_engine_up_to_date">The engine is up to date</string>
+    <string name="settings_engine_update_failed">Update failed: %1$s</string>
+    <string name="settings_engine_installing">Updating the engine…</string>
+    <string name="settings_engine_updated">Engine updated to %1$s</string>
+
+    <!-- 引擎检查（启动时的一次可见反馈） -->
+    <string name="engine_checking_title">Checking engine version…</string>
+    <string name="engine_checking_body">Preparing the engine and fetching the latest version information…</string>
+    <string name="engine_update_title">New version available</string>
+    <string name="engine_update_body">Engine version %1$s is ready to install. Update now?</string>
+    <string name="engine_update_later">Later</string>
+    <string name="engine_check_failed">Check failed: %1$s</string>
+    <string name="engine_not_ready">The parsing engine is not ready yet</string>
+    <string name="settings_cookies">Login cookies</string>
+    <string name="settings_cookies_title">YouTube cookies</string>
+    <string name="settings_cookies_summary_missing">Not imported. Import a cookies.txt exported from a signed-in browser to get past YouTube\'s bot check.</string>
+    <string name="settings_cookies_summary_imported">Imported · %1$s · %2$s</string>
+    <string name="settings_cookies_import">Import cookies</string>
+    <string name="settings_cookies_replace">Replace</string>
+    <string name="settings_cookies_clear">Remove</string>
+    <string name="settings_cookies_imported">Cookies imported (%1$s)</string>
+    <string name="settings_cookies_imported_no_auth">Imported, but not a signed-in session: %1$s missing. The browser you exported from was not logged in to YouTube.</string>
+    <string name="settings_cookies_auth_ok">Signed-in session detected</string>
+    <string name="settings_cookies_auth_missing">Not a signed-in session: %1$s missing</string>
+    <string name="settings_cookies_auth_detail">%1$d YouTube cookies, %2$d expired</string>
+    <string name="settings_cookies_export_guide_title">How to export cookies.txt</string>
+    <string name="settings_cookies_export_guide">1) Sign in to YouTube in a desktop browser. 2) Install the Get cookies.txt LOCALLY extension. 3) Open youtube.com and export cookies.txt with it. 4) Tap Import cookies here and pick that file. It must come from a signed-in browser, otherwise YouTube treats it as anonymous.</string>
+    <string name="settings_network">Network</string>
+    <string name="settings_network_title">Connection</string>
+    <string name="settings_network_checking">Checking…</string>
+    <string name="settings_network_via_vpn">Traffic goes through a VPN (%1$s) · DNS %2$s</string>
+    <string name="settings_network_not_vpn">Not going through a VPN (current: %1$s). DNS answers are being poisoned, so YouTube cannot be reached.</string>
+    <string name="settings_network_dns_title">Resolved address</string>
+    <string name="settings_network_dns_detail">www.youtube.com → %1$s</string>
+    <string name="settings_network_recheck">Recheck</string>
+    <string name="settings_session_mode_title">Resolution mode</string>
+    <string name="settings_session_mode_anon">Anonymous — no usable signed-in cookies. YouTube may ask for verification; another proxy node or imported cookies are more reliable.</string>
+    <string name="settings_session_mode_authed">Signed in — using your cookies. The session is sent with downloads; if you get blocked, the exit IP is most likely flagged.</string>
+    <string name="settings_cookies_cleared">Cookies removed</string>
+    <string name="settings_cookies_import_failed">Import failed: %1$s</string>
+    <string name="cookies_error_unreadable">The selected file could not be read.</string>
+    <string name="cookies_error_too_large">That file is too large to be a cookies.txt.</string>
+    <string name="cookies_error_not_netscape">Not a Netscape cookies.txt — the first line must be # HTTP Cookie File.</string>
+    <string name="cookies_error_no_youtube">No youtube.com cookies in that file. Export the YouTube session instead.</string>
+    <string name="settings_about">About</string>
+
+    <!-- 格式转换器 -->
+    <string name="settings_tools">Tools</string>
+    <string name="action_format_converter">Format converter</string>
+    <string name="settings_format_converter_summary">Convert a local video or audio file with the built-in FFmpeg</string>
+    <string name="converter_title">Format converter</string>
+    <string name="converter_source">Source file</string>
+    <string name="converter_target">Target format</string>
+    <string name="converter_no_file">No file selected</string>
+    <string name="converter_pick_file">Choose a file</string>
+    <string name="converter_pick_title">Pick a video or audio file</string>
+    <string name="converter_pick_hint">MP4 · MKV · WebM · MP3 · M4A and more</string>
+    <string name="converter_picked_detail">%1$s · tap to change</string>
+    <string name="converter_save_hint">Output is saved to Gallery / YTDown / Converted</string>
+    <string name="converter_start">Convert</string>
+    <string name="converter_running">Converting…</string>
+    <string name="converter_not_implemented_yet">FFmpeg execution is being wired up</string>
+    <string name="converter_success">Converted and saved to your gallery</string>
+    <string name="converter_failed">Conversion failed: %1$s</string>
+
+    <!-- 关于 -->
+    <string name="about_version">Version %1$s (%2$d)</string>
+    <string name="about_description">YTDown does one thing: turns a link into an offline file. A small standalone engine resolves the direct stream links, while every byte of the download is handled by native Android networking.</string>
+    <string name="about_min_sdk">Minimum system version</string>
+    <string name="about_min_sdk_value">Android 12 (API 31)</string>
+    <string name="about_locales">Languages</string>
+    <string name="about_locales_value">English, 简体中文, 繁體中文</string>
+    <string name="about_license_header">Open-source components</string>
+    <string name="about_license_body">OkHttp, Jetpack Compose, WorkManager and Coil are used under the Apache License 2.0.</string>
+
+    <!-- 通知与错误 -->
+    <string name="notification_channel_downloads">Download tasks</string>
+    <string name="error_engine_missing">The parsing engine is not installed. Install or update it in Settings.</string>
+    <string name="error_resolve_failed">Could not resolve the link: %1$s</string>
+    <string name="error_invalid_url">That does not look like a valid link.</string>
+    <string name="error_no_stream">No downloadable media stream was found.</string>
+    <string name="error_foreground_denied">The system blocked the background download service. Please start the download again.</string>
+    <string name="error_download_io">Connection dropped: %1$s. Retrying will fetch a fresh link and continue.</string>
+    <string name="error_download_403">The CDN refused the download (403). If you imported cookies, the session is most likely expired, or the IP that exported the cookies differs from your current proxy node — sign in again and re-export. Otherwise, start the download over.</string>
+    <string name="error_blocked_cookies">Blocked: YouTube returned a verification page instead of the video. Import cookies in Settings, then retry.</string>
+    <string name="error_blocked_cookies_authed">Blocked: YouTube returned a verification page instead of the video. Your signed-in session did not get through — the exit IP is most likely flagged (datacenter IPs get rejected) or the cookies expired: switch proxy nodes, or sign in again and re-export the cookies.</string>
+    <string name="error_network_reason_refused">connection refused</string>
+    <string name="error_network_reason_timeout">connection timed out</string>
+    <string name="error_network_reason_dns">DNS resolution failed</string>
+    <string name="error_network_reason_unreachable">network unreachable</string>
+    <string name="error_network_generic">Could not reach YouTube (%1$s). Check your connection and retry.</string>
+    <string name="error_network_vpn_blocked">Could not reach YouTube (%1$s). A VPN is active, but this app\'s traffic is not getting through — try another node, and make sure YTDown is not on the proxy app\'s access-control exclusion list.</string>
+    <string name="error_network_no_proxy">Could not reach YouTube (%1$s). Traffic is not going through a proxy (%2$s), so DNS is being poisoned — turn on your proxy and make sure YTDown is not on its access-control exclusion list.</string>
+
+    <!-- 玻璃游乐场 -->
+    <string name="settings_glass">Liquid glass</string>
+    <string name="action_glass_playground">Glass playground</string>
+    <string name="settings_glass_playground_summary">Tune the bottom bar material live</string>
+    <string name="glass_playground_title">Glass playground</string>
+    <string name="glass_playground_params">Material parameters</string>
+    <string name="glass_playground_preview_text">Liquid glass</string>
+    <string name="glass_param_corner_radius">Corner radius</string>
+    <string name="glass_param_blur_radius">Blur radius</string>
+    <string name="glass_param_refraction_height">Refraction height</string>
+    <string name="glass_param_refraction_amount">Refraction amount</string>
+    <string name="glass_param_chromatic_aberration">Chromatic aberration</string>
+    <string name="glass_param_reset">Reset to defaults</string>
+</resources>

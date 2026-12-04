@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 离线占位封面 2：酱紫 + 米白 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#3A2A33"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+    <path
+        android:fillColor="#6E4757"
+        android:pathData="M320,0 L320,180 L188,180 Z" />
+    <path
+        android:fillColor="#EFE6DC"
+        android:pathData="M96,90 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0" />
+    <path
+        android:fillColor="#6E4757"
+        android:pathData="M85,74 L85,106 L112,90 Z" />
+</vector>

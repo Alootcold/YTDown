@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 下载目录：Android/data/<pkg>/files/Movies/YTDown -->
+    <external-files-path
+        name="ytdown_downloads"
+        path="Movies/" />
+    <!-- 引擎目录等内部文件 -->
+    <files-path
+        name="ytdown_internal"
+        path="." />
+</paths>
