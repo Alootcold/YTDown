@@ -506,16 +506,5 @@ datastore-preferences 1.1.2 · okhttp 4.12.0 · coroutines 1.10.1 · coil 2.7.0 
 `ForegroundServiceStartNotAllowedException`。`DownloadWorker` 已兜住这一条：把任务明确标记为
 **失败并提示重试**，而不是让 worker 崩掉、在下载列表里留下永远卡住的僵尸任务。
 
-### Google Play 上架时还要做的一件事（不在代码里）
-
-Play Console 要求为**每一个**你声明的前台服务类型提供 **justification（用途说明）**，
-否则审核会被打回。对本 App：
-
-- 声明的类型：`dataSync`
-- 建议的 justification：**「用户主动发起的文件下载 / 用户发起的传输操作」**
-  （对应 Play 对 `dataSync` 的可选理由 "User-initiated file transfer" / "Transferring files"）
-- 同时在 Play Console 的 **Data safety** 里如实申报：下载流量会**离开设备**到 YouTube（CDN），
-  应用**不收集**任何数据。
-
 另外提醒：`dataSync` 在 Android 15+ 有**每 24 小时累计 6 小时**的运行上限（超时后系统会
 `onTimeout` 并停掉服务）。单个视频下载远达不到，但批量下载时需要留意。
